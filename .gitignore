@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.npz
+*.npy
+*.pth
+*.pt
+*.log
+*.jsonl
+.DS_Store
+.vscode/
+.idea/
