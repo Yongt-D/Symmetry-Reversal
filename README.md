@@ -1,5 +1,10 @@
 # Symmetry Reversal (`reversal_audit`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25721000.svg)](https://doi.org/10.5281/zenodo.25721000)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](requirements.txt)
+[![PyTorch 2.0+](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C.svg)](requirements.txt)
+
 Official PyTorch implementation of **Auditing and Certifying Systematic Label Errors by Symmetry Reversal**  
 *Yongtao Deng, Dajiang Lei, Liping Zhang, Jiaxin Li, and Weisheng Li*
 
@@ -122,13 +127,24 @@ Released under the [MIT License](LICENSE).
 
 ## Citation
 
-If you find this code useful in your research, please cite:
+If you find this code useful in your research, please cite the paper and/or software archive (permanent Zenodo Concept DOI: [10.5281/zenodo.25721000](https://doi.org/10.5281/zenodo.25721000); v1.0.0 snapshot DOI: [10.5281/zenodo.25721001](https://doi.org/10.5281/zenodo.25721001)):
 
 ```bibtex
 @article{deng2026symmetry,
   title={Auditing and Certifying Systematic Label Errors by Symmetry Reversal},
   author={Deng, Yongtao and Lei, Dajiang and Zhang, Liping and Li, Jiaxin and Li, Weisheng},
   journal={IEEE Transactions on Pattern Analysis and Machine Intelligence (under review)},
-  year={2026}
+  year={2026},
+  url={https://github.com/Yongt-D/Symmetry-Reversal}
+}
+
+@software{deng2026symmetry_code,
+  author={Deng, Yongtao and Lei, Dajiang and Zhang, Liping and Li, Jiaxin and Li, Weisheng},
+  title={Symmetry-Reversal: Auditing and Certifying Systematic Label Errors by Symmetry Reversal},
+  year={2026},
+  publisher={Zenodo},
+  version={v1.0.0},
+  doi={10.5281/zenodo.25721000},
+  url={https://doi.org/10.5281/zenodo.25721000}
 }
 ```
