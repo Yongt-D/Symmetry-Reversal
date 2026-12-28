@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Symmetry-Reversal: Auditing and Certifying Systematic Label Errors by Symmetry Reversal"
+version: "1.0.0"
+date-released: "2026-12-28"
+repository-code: "https://github.com/Yongt-D/Symmetry-Reversal"
+url: "https://github.com/Yongt-D/Symmetry-Reversal"
+license: MIT
+abstract: "Official PyTorch implementation (reversal_audit) for the paper 'Auditing and Certifying Systematic Label Errors by Symmetry Reversal'. Implements the 1,574-parameter D4 symmetry-blind judge, FFT-based shift scoring, coordinate search, exact finite-sample reversal and exchange randomization tests, simultaneous confidence regions, unit tests, and reproducibility scripts."
+keywords:
+  - label noise
+  - systematic label errors
+  - symmetry
+  - equivariance
+  - registration
+  - randomization tests
+  - semantic segmentation
+  - 3D object detection
+authors:
+  - family-names: Deng
+    given-names: Yongtao
+    affiliation: "Chongqing University of Posts and Telecommunications"
+    orcid: "https://orcid.org/0000-0001-6423-885X"
+  - family-names: Lei
+    given-names: Dajiang
+    affiliation: "Chongqing University of Posts and Telecommunications"
+    orcid: "https://orcid.org/0000-0002-7482-6417"
+  - family-names: Zhang
+    given-names: Liping
+    affiliation: "Chongqing University of Posts and Telecommunications"
+    orcid: "https://orcid.org/0000-0002-3045-3073"
+  - family-names: Li
+    given-names: Jiaxin
+    affiliation: "Chongqing University of Posts and Telecommunications"
+    orcid: "https://orcid.org/0000-0002-1237-542X"
+  - family-names: Li
+    given-names: Weisheng
+    affiliation: "Chongqing University of Posts and Telecommunications"
+    orcid: "https://orcid.org/0000-0002-9033-8245"
